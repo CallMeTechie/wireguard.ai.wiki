@@ -12,6 +12,7 @@ Internet → VPS (WireGuard Server) → TCP-Proxy → Heimnetzwerk (WG Client) �
 ```
 
 **Warum TCP-Proxy statt Web-Guacamole?**
+
 ✅ Funktioniert mit allen nativen RDP-Clients (mstsc, Remmina, etc.)  
 ✅ Bessere Performance und geringere Latenz  
 ✅ Unterstützt alle RDP-Features (Dateienübertragung, Zwischenablage, etc.)  
